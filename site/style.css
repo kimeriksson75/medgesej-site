@@ -98,6 +98,7 @@ h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.6rem
 @media (max-width: 780px) { .about { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 .about h2 { margin-bottom: 16px; }
 .about p { margin: 0; max-width: 56ch; }
+.about p + p { margin-top: 12px; }
 .principles { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
 .principles li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; align-items: start; }
 .principles svg { width: 22px; height: 22px; margin-top: 2px; color: var(--muted); }
