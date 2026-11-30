@@ -378,3 +378,52 @@ body { font-size: 1rem; }
 
 /* Nästa tåg på mobil: ytan är lika hög som telefonen, så att den inte klipps. */
 @media (max-width: 780px) { .stage-single { aspect-ratio: 4 / 5; } }
+
+/* ---------- Telefonen (2026-11-30) ----------
+   Ram, hörn och ö räknas i procent av telefonens bredd (cqw), så att den ser ut som en iPhone
+   i alla storlekar. Med fasta pixlar blev en smal telefon en kapsel.
+   Mått efter iPhone 15/16: skärmen är 92 % av bredden, hörnen 14 % av skärmens bredd,
+   ramen är 4 % (en smal kant av titan och 2,7 % svart glas), ön 32 × 9 % av skärmen. */
+.phone {
+  --edge: #2b3038;
+  container-type: inline-size;
+  position: relative;
+  display: block;
+  aspect-ratio: 100 / 208;
+  padding: 0;
+  background: var(--edge);
+  border-radius: 16.9% / 8.1%;
+}
+.phone img {
+  position: absolute;
+  inset: 4cqw;
+  width: calc(100% - 8cqw);
+  height: calc(100% - 8cqw);
+  object-fit: cover;
+  border-radius: 12.9cqw;
+  box-shadow: 0 0 0 2.7cqw #050608;
+}
+/* Dynamic Island. */
+.phone::after {
+  content: "";
+  position: absolute;
+  top: 6.4cqw;
+  left: 50%;
+  width: 29.4cqw;
+  height: 8.6cqw;
+  translate: -50% 0;
+  border-radius: 99px;
+  background: #000;
+}
+/* Knapparna: volym till vänster, på/av till höger. */
+.phone::before {
+  content: "";
+  position: absolute;
+  top: 50cqw;
+  left: -.8cqw;
+  width: .9cqw;
+  height: 15cqw;
+  border-radius: .5cqw 0 0 .5cqw;
+  background: var(--edge);
+  box-shadow: 0 19cqw 0 var(--edge), 100.7cqw 12cqw 0 var(--edge);
+}
