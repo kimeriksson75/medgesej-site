@@ -42,7 +42,7 @@ Vårt uppdrag, ordagrant:
 1. **En sak per app.** Inga menyer fulla av funktioner du inte bad om.
 2. **Där du redan tittar.** Låsskärmen, widgeten och notisen.
 3. **Inget konto, ingen spårning.** Din position stannar i telefonen.
-4. **Öppna data.** Tidtabeller, väder och städtider från SL, Trafiklab, SMHI och Stockholms stad.
+4. **Öppna data.** Avgångar från SL, väder från SMHI och städtider från städernas egna öppna data.
 
 ## Produkterna
 
@@ -50,8 +50,8 @@ Beskriv bara det som finns. Kontrollera mot appen, App Store-texten eller integr
 
 | App | Rubrik | Ursprung | Status |
 | --- | --- | --- | --- |
-| **Nästa tåg** | Du behöver inte passa tåget. Tåget kan passa dig. | Varje morgon på väg till jobbet: sen, med telefonen i handen, osäker på om man behöver skynda sig. | Webbapp live, snart på App Store. SL i Stockholms län. |
-| **Flytta bilen** | För att parkeringsböter är ett rätt tråkigt sätt att börja dagen. | Vi glömde städnatten och fick en parkeringsbot. | I TestFlight. Pris (49 kr/år, 14 dagar gratis) är inte bekräftat, nämn det inte publikt än. |
+| **Nästa tåg** | Du behöver inte passa tåget. Tåget kan passa dig. | Varje morgon på väg till jobbet: sen, med telefonen i handen, osäker på om man behöver skynda sig. | Webbapp live, snart på App Store. SL i Stockholms län. Nästa bygge har widget, steg på låsskärmen, snooze och regnvarning. |
+| **Flytta bilen** | För att parkeringsböter är ett rätt tråkigt sätt att börja dagen. | Vi glömde städnatten och fick en parkeringsbot. | I TestFlight. Stockholm, Göteborg och Malmö, fler städer på väg. Pris (49 kr/år, 14 dagar gratis) är inte bekräftat, nämn det inte publikt än. |
 
 Appen heter Flytta bilen, inte "parkeringsappen".
 
