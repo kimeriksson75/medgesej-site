@@ -378,3 +378,27 @@ body { font-size: 1rem; }
 
 /* Nästa tåg på mobil: ytan är lika hög som telefonen, så att den inte klipps. */
 @media (max-width: 780px) { .stage-single { aspect-ratio: 4 / 5; } }
+
+/* ---------- Luft kring linjerna (2026-11-30) ----------
+   En linje delar av, den ska inte trycka mot texten. Varje avsnitt får lika mycket luft
+   ovanför och under linjen: 72 px på stor skärm, 48 px på mobil. Där en bild eller
+   faktaraden redan avslutar blocket behövs ingen linje alls. */
+:root { --air: 72px; }
+@media (max-width: 780px) { :root { --air: 48px; } }
+
+section { padding-block: var(--air); }
+section > .pair:first-child { padding-top: 0; }
+section > .pair:last-child { padding-bottom: 0; }
+.work { padding-block: 0 var(--air); }
+.not-agency { margin-bottom: 0; }
+
+/* Efter en bildyta eller faktaraden: bilden avslutar, luften räcker. */
+:is(.stage, .index) + section { border-top: 0; }
+
+/* Linjer ovanför punkter i listor. */
+.ways li, .features li { padding-top: 20px; }
+.ways { padding-bottom: 48px; }
+.not-agency { padding-top: 24px; }
+
+footer { margin-top: var(--air); padding-top: 28px; }
+main > section:last-child { padding-bottom: 0; }
