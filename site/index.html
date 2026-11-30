@@ -27,73 +27,84 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="/" aria-label="Medges Ej, startsida">Medges ej</a>
+    <a class="brand" href="/" aria-label="Medges Ej, startsida"><span>Medges Ej</span><span class="sub">Appstudio</span></a>
+    <a class="mark" href="/" tabindex="-1" aria-hidden="true">ej</a>
     <nav class="nav" aria-label="Huvudmeny">
       <a href="/#produkter">Produkter</a>
-      <a class="nav-extra" href="/#sa-arbetar-vi">Så arbetar vi</a>
       <a href="/om/">Om oss</a>
       <a href="/#kontakt">Kontakt</a>
     </nav>
   </header>
 
   <main>
-    <div class="hero hero-split">
-      <div class="hero-text">
-        <p class="eyebrow">Appstudio</p>
-        <h1>Vardagen krånglar. Vi bygger bort det.</h1>
-        <p class="lede">Vi gör appar av sådant som stör oss i vardagen, ett problem i taget. Först ut är Flytta bilen, som påminner dig innan gatan där bilen står ska städas.</p>
-        <div class="cta">
-          <a class="button" href="/produkter/flytta-bilen/">Se Flytta bilen</a>
-          <a class="button ghost" href="#kontakt">Hör av dig</a>
-        </div>
+    <div class="intro">
+      <h1>Vardagen krånglar. Vi bygger bort det.</h1>
+      <div class="intro-side">
+        <p>Vi gör appar av sådant som stör oss i vardagen, ett problem i taget. Först ut är Flytta bilen, som påminner dig innan gatan där bilen står ska städas.</p>
+        <p class="links-small"><a href="/produkter/flytta-bilen/">Se Flytta bilen <span aria-hidden="true">→</span></a> <a href="#kontakt">Hör av dig</a></p>
       </div>
-      <figure class="shot hero-shot"><div class="phone"><img src="/bilder/flytta-bilen-1-parkerad.jpg" alt="Flytta bilen: bilen står på Malmskillnadsgatan, tre dygn kvar till städningen fredag 00.00–06.00" width="659" height="1434"></div><figcaption>Tre dygn till städningen.</figcaption></figure>
     </div>
 
-    <section id="produkter" aria-labelledby="produkter-rubrik">
-      <p class="eyebrow">Utvalda produkter</p>
-      <h2 id="produkter-rubrik">Ett problem i taget.</h2>
+    <section id="produkter" class="work" aria-labelledby="produkter-rubrik">
+      <h2 id="produkter-rubrik" class="visually-hidden">Ett problem i taget.</h2>
 
-      <article class="product">
-        <div class="product-text">
-          <p class="kicker">Flytta bilen · Stockholm, Göteborg och Malmö</p>
+      <a class="stage stage-float" href="/produkter/flytta-bilen/" aria-label="Flytta bilen, läs mer">
+        <span class="float f1"><span class="phone"><img src="/bilder/flytta-bilen-1-parkerad.jpg" alt="Flytta bilen: bilen står på Malmskillnadsgatan, tre dygn kvar till städningen fredag 00.00–06.00" width="659" height="1434"></span></span>
+        <span class="float f2"><span class="phone"><img src="/bilder/flytta-bilen-3-notis.jpg" alt="Notis från Flytta bilen: Flytta bilen i kväll. Parkeringsförbud på Malmskillnadsgatan från midnatt i natt." width="659" height="1434" loading="lazy"></span></span>
+      </a>
+      <dl class="index">
+        <div><dt>App</dt><dd>Flytta bilen</dd></div>
+        <div><dt>Var</dt><dd>Stockholm, Göteborg och Malmö</dd></div>
+        <div><dt>Status</dt><dd>I test, snart på App Store</dd></div>
+        <div><dt>&nbsp;</dt><dd><a href="/produkter/flytta-bilen/">Läs mer <span aria-hidden="true">→</span></a></dd></div>
+      </dl>
+      <div class="pair">
+        <p class="label">Ett problem i taget.</p>
+        <div>
           <h3>För att parkeringsböter är ett rätt tråkigt sätt att börja dagen.</h3>
           <p>Vi glömde städnatten. Morgonen efter satt lappen på rutan. Flytta bilen vet när gatan städas och påminner kvällen innan och en timme före.</p>
-          <p class="meta">iPhone · <span class="pill dev">I test, snart på App Store</span></p>
-          <a class="more" href="/produkter/flytta-bilen/">Läs mer om Flytta bilen <span aria-hidden="true">→</span></a>
         </div>
-        <div class="product-shots"><figure class="shot"><div class="phone"><img src="/bilder/flytta-bilen-3-notis.jpg" alt="Notis från Flytta bilen: Flytta bilen i kväll. Parkeringsförbud på Malmskillnadsgatan från midnatt i natt." width="659" height="1434" loading="lazy"></div><figcaption>Påminnelsen kvällen innan.</figcaption></figure></div>
-      </article>
-      <article class="product flip">
-        <div class="product-text">
-          <p class="kicker">Nästa tåg · SL i Stockholms län</p>
-          <h3>Du behöver inte passa tåget. Tåget kan passa dig.</h3>
-          <p>Sen, med telefonen i handen: hinner jag eller inte? Nästa tåg räknar med gångtiden till hållplatsen och säger när du ska gå. Grönt, gult, rött.</p>
-          <p class="meta">iPhone och webb · <span class="pill soon">Snart på App Store</span></p>
-          <a class="more" href="/produkter/nasta-tag/">Läs mer om Nästa tåg <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="product-shots"><figure class="shot"><div class="phone"><img src="/bilder/nasta-tag-1-home.jpg" alt="Nästa tåg: fyra minuter kvar innan du ska gå mot 21.09-tåget hem" width="660" height="1434" loading="lazy"></div><figcaption>Fyra minuter till du ska gå.</figcaption></figure></div>
-      </article>
+      </div>
 
+      <figure class="stage stage-photo"><img src="/bilder/foto-gata.jpg" alt="Gata i Stockholm med parkerade bilar och skyltar längs trottoaren" loading="lazy"><p class="photo-line">Hellre en notis än en lapp på rutan.</p><figcaption>Foto: Unsplash</figcaption></figure>
+
+      <div class="split">
+        <a class="stage stage-single" href="/produkter/nasta-tag/" aria-label="Nästa tåg, läs mer"><span class="phone"><img src="/bilder/nasta-tag-1-home.jpg" alt="Nästa tåg: fyra minuter kvar innan du ska gå mot 21.09-tåget hem" width="660" height="1434" loading="lazy"></span></a>
+        <div class="split-text">
+          <p class="label">Nästa tåg · SL i Stockholms län</p>
+          <h3>Du behöver inte passa tåget. Tåget kan passa dig.</h3>
+          <p>Sen, med telefonen i handen: hinner jag eller inte? Nästa tåg räknar med gångtiden till hållplatsen och säger när du ska gå.</p>
+          <p class="links-small"><span class="muted">iPhone och webb · Snart på App Store</span> <a href="/produkter/nasta-tag/">Läs mer <span aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
     </section>
 
     <section id="sa-arbetar-vi" aria-labelledby="sa-rubrik">
-      <p class="eyebrow">Så arbetar vi</p>
-      <h2 id="sa-rubrik" class="statement">Vi gillar när saker bara fungerar.</h2>
-      <p class="section-lede">Den bästa appen är den du knappt märker. Den gör sitt jobb och hör av sig när det spelar roll. Inte oftare.</p>
+      <div class="pair">
+        <p class="label">Så arbetar vi</p>
+        <div>
+          <h2 id="sa-rubrik" class="statement">Vi gillar när saker bara fungerar.</h2>
+          <p class="section-lede">Den bästa appen är den du knappt märker. Den gör sitt jobb och hör av sig när det spelar roll. Inte oftare.</p>
+        </div>
+      </div>
       <ol class="ways">
         <li><b>En sak per app.</b><span>Inga menyer fulla av funktioner du inte bad om.</span></li>
         <li><b>Där du redan tittar.</b><span>Låsskärmen, widgeten och notisen. Du ska inte behöva leta upp appen.</span></li>
         <li><b>Inget konto, ingen spårning.</b><span>Din position stannar i telefonen. Vi sparar den inte.</span></li>
         <li><b>Öppna data.</b><span>Avgångar från SL, väder från SMHI och städtider från städernas egna öppna data.</span></li>
       </ol>
-      <p class="not-agency"><span id="om">Ingen byrå, inga timmar till salu. Bara egna appar.</span> <a class="more" href="/om/">Läs varför vi finns <span aria-hidden="true">→</span></a></p>
+      <p class="not-agency"><span id="om">Ingen byrå, inga timmar till salu. Bara egna appar.</span> <a href="/om/">Läs varför vi finns <span aria-hidden="true">→</span></a></p>
     </section>
 
     <section id="kontakt" aria-labelledby="kontakt-rubrik">
-      <p class="eyebrow">Kontakt</p>
-      <h2 id="kontakt-rubrik">Har du också stört dig på något?</h2>
-      <p class="contact-text">Berätta. Det kan vara en idé, ett vardagsproblem som borde ha en app eller något i våra appar som inte gör som det ska. Skriv till <a href="mailto:hej@medgesej.se">hej@medgesej.se</a>, vi läser allt. Behöver du hjälp med en app finns svaren på <a href="/support/">supportsidan</a>.</p>
+      <div class="pair">
+        <p class="label">Kontakt</p>
+        <div>
+          <h2 id="kontakt-rubrik" class="statement">Har du också stört dig på något?</h2>
+          <p class="contact-text">Berätta. Det kan vara en idé, ett vardagsproblem som borde ha en app eller något i våra appar som inte gör som det ska. Vi läser allt. Behöver du hjälp med en app finns svaren på <a href="/support/">supportsidan</a>.</p>
+          <p class="big-link"><a href="mailto:hej@medgesej.se">hej@medgesej.se</a></p>
+        </div>
+      </div>
     </section>
   </main>
 
