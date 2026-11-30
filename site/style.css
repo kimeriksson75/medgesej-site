@@ -368,7 +368,7 @@ body { font-size: 1rem; }
 .stage-photo::after {
   background: linear-gradient(180deg,
     rgba(6, 17, 29, .66) 0%, rgba(6, 17, 29, .4) 30%, rgba(6, 17, 29, 0) 62%,
-    rgba(6, 17, 29, 0) 78%, rgba(6, 17, 29, .5) 100%);
+    rgba(6, 17, 29, 0) 72%, rgba(6, 17, 29, .66) 100%);
 }
 .stage-photo figcaption { font-size: .8125rem; opacity: 1; text-shadow: 0 1px 3px rgba(6, 17, 29, .7); }
 .stage-photo picture { position: absolute; inset: 0; z-index: -1; }
@@ -378,3 +378,6 @@ body { font-size: 1rem; }
 
 /* Nästa tåg på mobil: ytan är lika hög som telefonen, så att den inte klipps. */
 @media (max-width: 780px) { .stage-single { aspect-ratio: 4 / 5; } }
+
+/* Amazonen står långt ner i det stående fotot: visa bilen, inte fasaden. */
+.stage-photo.photo-bil img { object-position: 50% 64%; }
