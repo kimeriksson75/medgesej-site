@@ -107,9 +107,10 @@ Så låter vi inte
 
 ## Visuell identitet
 
-- **Logga:** tilläggstavlan. Vit skylt, svart ram, texten "Medges ej" i tung, lite smal systemfont. Hemskärmsikonen har "Medges" över ett stort "ej", favicon bara "ej".
+- **Logga:** tilläggstavlan. Vit skylt, svart ram, texten "Medges ej". På sajten (från 2026-11-30) står namnet i klartext uppe till vänster och en liten tavla med "ej" i mitten, som symbol. Hemskärmsikonen har "Medges" över ett stort "ej", favicon bara "ej".
 - **Färger (Skylt):** botten `#f6f7f9`, text `#0e1b2c`, dämpad text `#56627a`, linjer `#d5dbe3`, blå `#1b5faa`, röd `#c8232c`. Blått är det man gör: knappar och länkar. Rött är förbudet och används sparsamt.
 - **Ljust läge:** sajten är alltid ljus, så att foton och skärmbilder får lysa. Apparna får ha mörkt läge (Flytta bilens Kvällsblå).
-- **Typografi:** systemets typsnitt (San Francisco på Apple). Rubriker tunga (800–900) och lite smala, stora och vänsterställda. Mycket luft. Riktningen är Kurppa Hosk: enkelt, lugnt, förtroendeingivande.
+- **Typografi:** systemets typsnitt (San Francisco på Apple). Rubriker stora, i halvfet vikt (600) med tät spärrning, vänsterställda. Små etiketter och menyer i normal vikt. Mycket luft. Riktningen är Kurppa Hosk: enkelt, lugnt, förtroendeingivande (Kims beslut 2026-11-30, ersätter de tunga 800–900).
+- **Layout:** bilderna bär sidan. Stora bildytor utan rundade hörn står tätt (8 px mellanrum): ljusgrå yta med svävande telefoner, foton i full bredd, en mörk yta (Kvällsblå) för kvällen. Under bilderna en rad små fakta. Text i två spalter: liten etikett till vänster, text till höger. Länkar som understruken text, inte knappar.
 - **Bilder:** riktiga skärmbilder i telefonram, och vardagsfoton från gatan med en kort, kaxig rad ovanpå ("Städning tisdagar 00–06. Igen."). Foton ska ha licens som tillåter kommersiell användning, till exempel Unsplash License.
 - **Undvik:** en röd ruta med vit text (tv-programmet "Medges Ej" använder det), neonfärger och aggressiva paletter, stockfoton med leende människor framför datorer.

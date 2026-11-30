@@ -27,55 +27,88 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="/" aria-label="Medges Ej, startsida">Medges ej</a>
+    <a class="brand" href="/" aria-label="Medges Ej, startsida"><span>Medges Ej</span><span class="sub">Flytta bilen</span></a>
+    <a class="mark" href="/" tabindex="-1" aria-hidden="true">ej</a>
     <nav class="nav" aria-label="Huvudmeny">
       <a href="/#produkter">Produkter</a>
-      <a class="nav-extra" href="/#sa-arbetar-vi">Så arbetar vi</a>
       <a href="/om/">Om oss</a>
       <a href="/#kontakt">Kontakt</a>
     </nav>
   </header>
 
   <main class="product-page">
-    <div class="hero">
-      <p class="eyebrow"><a href="/#produkter">Utvalda produkter</a> · Stockholm, Göteborg och Malmö</p>
+    <div class="intro">
       <h1>Flytta bilen</h1>
-      <p class="lede">För att parkeringsböter är ett rätt tråkigt sätt att börja dagen. Spara parkeringen så håller appen koll på städnätterna och påminner i god tid.</p>
-      <span class="pill dev">I test, snart på App Store</span>
+      <div class="intro-side">
+        <p>För att parkeringsböter är ett rätt tråkigt sätt att börja dagen. Spara parkeringen så håller appen koll på städnätterna och påminner i god tid.</p>
+        <p class="links-small"><span class="muted">iPhone · Stockholm, Göteborg och Malmö · I test, snart på App Store</span></p>
+      </div>
     </div>
 
-    <div class="gallery">
-      <figure class="shot"><div class="phone"><img src="/bilder/flytta-bilen-1-parkerad.jpg" alt="Flytta bilen: bilen står på Malmskillnadsgatan, tre dygn kvar till städningen fredag 00.00–06.00, påminnelse torsdag kl 19.00" width="659" height="1434" loading="lazy"></div><figcaption>Bilen och nästa städnatt.</figcaption></figure>
-      <figure class="shot"><div class="phone"><img src="/bilder/flytta-bilen-2-utforska.jpg" alt="Flytta bilen: Hornsgatan på kartan, fritt till midnatt natten mot fredag" width="659" height="1434" loading="lazy"></div><figcaption>Kolla gatan innan du parkerar.</figcaption></figure>
-      <figure class="shot"><div class="phone"><img src="/bilder/flytta-bilen-3-notis.jpg" alt="Notis från Flytta bilen: Flytta bilen i kväll. Parkeringsförbud på Malmskillnadsgatan från midnatt i natt." width="659" height="1434" loading="lazy"></div><figcaption>Påminnelsen kvällen innan.</figcaption></figure>
+    <div class="stage stage-three">
+      <figure class="float f1"><span class="phone"><img src="/bilder/flytta-bilen-2-utforska.jpg" alt="Flytta bilen: Hornsgatan på kartan, fritt till midnatt natten mot fredag" width="659" height="1434"></span></figure>
+      <figure class="float f2"><span class="phone"><img src="/bilder/flytta-bilen-1-parkerad.jpg" alt="Flytta bilen: bilen står på Malmskillnadsgatan, tre dygn kvar till städningen fredag 00.00–06.00, påminnelse torsdag kl 19.00" width="659" height="1434"></span></figure>
     </div>
+    <dl class="index">
+      <div><dt>01</dt><dd>Kolla gatan innan du parkerar.</dd></div>
+      <div><dt>02</dt><dd>Bilen och nästa städnatt.</dd></div>
+      <div><dt>03</dt><dd>Påminnelsen kvällen innan.</dd></div>
+      <div><dt>Data</dt><dd>Städernas egna öppna data</dd></div>
+    </dl>
 
     <section aria-labelledby="varfor-rubrik">
-      <h2 id="varfor-rubrik">Varför vi byggde den</h2>
-      <p class="story">Vi glömde städnatten. Morgonen efter satt lappen där på rutan. Skylten hade sagt det hela tiden, vi hade bara inte tänkt på det. Flytta bilen tänker på det åt dig: den vet när gatan ska städas och påminner i god tid, så att bilen står någon annanstans när det är dags.</p>
+      <div class="pair">
+        <p class="label">Varför vi byggde den</p>
+        <div>
+          <h2 id="varfor-rubrik" class="statement">Skylten hade sagt det hela tiden.</h2>
+          <p class="story">Vi glömde städnatten. Morgonen efter satt lappen där på rutan. Skylten hade sagt det hela tiden, vi hade bara inte tänkt på det. Flytta bilen tänker på det åt dig: den vet när gatan ska städas och påminner i god tid, så att bilen står någon annanstans när det är dags.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="map-section" aria-labelledby="karta-rubrik">
-      <div class="map-text">
-        <h2 id="karta-rubrik">Gatan som ska städas, och inget annat.</h2>
-        <p>Spara parkeringen så hittar appen gatan, sidan du står på och när den städas. Här är det Hornsgatan på Södermalm.</p>
+    <div class="stage stage-dark">
+      <div class="dark-text">
+        <p class="label">03</p>
+        <p class="dark-line">Flytta bilen i kväll.</p>
+        <p>Påminnelsen kommer kvällen innan och en timme före. Hellre en notis än en lapp på rutan.</p>
       </div>
-      <figure class="map-figure"><img src="/bilder/karta-hornsgatan.jpg" alt="Karta över Hornsgatan på Södermalm med gatan markerad i rött och bilen som ett P" width="1600" height="1200" loading="lazy">
-        <p class="map-tag"><b>Fredag 00.00–06.00</b>Hornsgatan, Södermalm</p>
-        <figcaption>© OpenStreetMap · OpenFreeMap</figcaption></figure>
+      <span class="phone"><img src="/bilder/flytta-bilen-3-notis.jpg" alt="Notis från Flytta bilen: Flytta bilen i kväll. Parkeringsförbud på Malmskillnadsgatan från midnatt i natt." width="659" height="1434" loading="lazy"></span>
+    </div>
+
+    <section aria-labelledby="karta-rubrik">
+      <div class="pair">
+        <p class="label">Kartan</p>
+        <div>
+          <h2 id="karta-rubrik" class="statement">Gatan som ska städas, och inget annat.</h2>
+          <p class="story">Spara parkeringen så hittar appen gatan, sidan du står på och när den städas. Här är det Hornsgatan på Södermalm.</p>
+        </div>
+      </div>
     </section>
+    <figure class="stage map-figure"><img src="/bilder/karta-hornsgatan.jpg" alt="Karta över Hornsgatan på Södermalm med gatan markerad i rött och bilen som ett P" width="1600" height="1200" loading="lazy">
+      <p class="map-tag"><b>Fredag 00.00–06.00</b>Hornsgatan, Södermalm</p>
+      <figcaption>© OpenStreetMap · OpenFreeMap</figcaption></figure>
 
     <section aria-labelledby="funkar-rubrik">
-      <h2 id="funkar-rubrik">Så funkar det</h2>
-      <ul class="features"><li><b>Städnatten i koll.</b><span>Du ser direkt hur länge bilen får stå, och får en påminnelse i god tid.</span></li><li><b>Dela bilen.</b><span>Delar ni bil ser alla var den står och vem som parkerade den senast.</span></li><li><b>Parkerar själv.</b><span>Slå på automatisk parkering så märker appen när bilresan slutar och frågar om den ska spara platsen.</span></li></ul>
+      <div class="pair">
+        <p class="label">Så funkar det</p>
+        <div>
+          <h2 id="funkar-rubrik" class="visually-hidden">Så funkar det</h2>
+          <ul class="features"><li><b>Städnatten i koll.</b><span>Du ser direkt hur länge bilen får stå, och får en påminnelse i god tid.</span></li><li><b>Dela bilen.</b><span>Delar ni bil ser alla var den står och vem som parkerade den senast.</span></li><li><b>Parkerar själv.</b><span>Slå på automatisk parkering så märker appen när bilresan slutar och frågar om den ska spara platsen.</span></li></ul>
+        </div>
+      </div>
     </section>
 
-    <figure class="photo"><img src="/bilder/foto-volvo.jpg" alt="En gammal vit Volvo parkerad vid trottoaren i Stockholm" loading="lazy"><p class="photo-line">Bilen står bra till torsdag.</p><figcaption>Foto: Unsplash</figcaption></figure>
+    <figure class="stage stage-photo"><img src="/bilder/foto-volvo.jpg" alt="En gammal vit Volvo parkerad vid trottoaren i Stockholm" loading="lazy"><p class="photo-line">Bilen står bra till torsdag.</p><figcaption>Foto: Unsplash</figcaption></figure>
 
     <section aria-labelledby="fakta-rubrik">
-      <h2 id="fakta-rubrik">Bra att veta</h2>
-      <p class="facts">Inget konto, ingen reklam. Platsen stannar i telefonen. Servicetider från Stockholms, Göteborgs och Malmös öppna data, och fler städer är på väg.</p>
-      <p class="links-row"><a href="/flytta-bilen/integritet/">Integritetspolicy</a> <a href="mailto:hej@medgesej.se">hej@medgesej.se</a></p>
+      <div class="pair">
+        <p class="label">Bra att veta</p>
+        <div>
+          <h2 id="fakta-rubrik" class="visually-hidden">Bra att veta</h2>
+          <p class="facts">Inget konto, ingen reklam. Platsen stannar i telefonen. Servicetider från Stockholms, Göteborgs och Malmös öppna data, och fler städer är på väg.</p>
+          <p class="links-small"><a href="/flytta-bilen/integritet/">Integritetspolicy</a> <a href="mailto:hej@medgesej.se">hej@medgesej.se</a></p>
+        </div>
+      </div>
     </section>
   </main>
 
