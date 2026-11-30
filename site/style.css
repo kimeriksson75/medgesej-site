@@ -454,3 +454,28 @@ section > .pair:last-child { padding-bottom: 0; }
 
 footer { margin-top: var(--air); padding-top: 28px; }
 main > section:last-child { padding-bottom: 0; }
+
+/* ---------- Om oss: bilder och länkar (2026-11-30) ----------
+   Två avsnitt får ett foto bredvid texten, så att sidan inte blir en enda textvägg.
+   Länkarna i löptexten ser ut som på resten av sajten: textfärg och tunn understrykning. */
+.about-page .with-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); grid-template-rows: auto 1fr; column-gap: 64px; align-items: start; }
+.about-page .with-photo > h2, .about-page .with-photo > .story { grid-column: 1; }
+.about-photo { grid-column: 2; grid-row: 1 / span 2; margin: 0; display: grid; gap: 10px; }
+.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1066 / 1333; object-fit: cover; }
+.about-photo figcaption { font-size: .8125rem; color: var(--muted); }
+@media (max-width: 780px) {
+  .about-page .with-photo { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .about-photo { grid-column: 1; grid-row: auto; margin-top: 12px; }
+}
+.story a { color: var(--fg); font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.story a:hover { color: var(--accent); }
+
+/* ---------- Påminnelsen: notis och widget sida vid sida ---------- */
+.stage-dark .phones { display: flex; justify-content: center; gap: 6%; }
+.stage-dark .phones .phone { width: min(46%, 250px); }
+
+/* Hero på mobil: telefonerna lite mindre och högre upp, så att den högra inte klipps i nederkant. */
+@media (max-width: 680px) {
+  .stage-float .f1 { width: 40%; left: 8%; top: 7%; }
+  .stage-float .f2 { width: 40%; left: 52%; top: 17%; }
+}
