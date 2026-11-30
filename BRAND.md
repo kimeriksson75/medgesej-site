@@ -24,7 +24,7 @@ Huvudbudskap (Kims beslut 2026-11-30):
 
 Fasta rubriker per avsnitt:
 
-- Produkter: *Två appar. Två nej mindre.*
+- Produkter: *Ett problem i taget.*
 - Så arbetar vi: *Vi gillar när saker bara fungerar.*
 - Om Medges Ej: *Vi medger inte krångel.*
 - Kontakt: *Har du också stört dig på något?*
@@ -54,6 +54,10 @@ Beskriv bara det som finns. Kontrollera mot appen, App Store-texten eller integr
 | **Flytta bilen** | För att parkeringsböter är ett rätt tråkigt sätt att börja dagen. | Vi glömde städnatten och fick en parkeringsbot. | I TestFlight. Stockholm, Göteborg och Malmö, fler städer på väg. Pris (49 kr/år, 14 dagar gratis) är inte bekräftat, nämn det inte publikt än. |
 
 Appen heter Flytta bilen, inte "parkeringsappen".
+
+**Apparna står var för sig** (Kims beslut 2026-11-30). De löser två helt olika problem och är inget paket. Räkna inte apparna ("två appar", "båda", "just nu två") och låt dem inte dela bild, karta eller budskap. Medges Ej handlar om att lösa ett problem ordentligt, inte om antal.
+
+**Flytta bilen går först.** Den har kommit längst och leder startsidan, hjälten och delningsbilder. Kartan används bara för Flytta bilen.
 
 ## Röst och ton
 
