@@ -351,3 +351,30 @@ footer { font-size: .85rem; padding-top: 20px; }
 .eyebrow a { text-decoration: underline; text-underline-offset: 4px; }
 .button { border-radius: 0; font-weight: 600; }
 @media (max-width: 780px) { .gallery { margin-inline: -20px; padding-inline: 20px; } }
+
+/* ---------- Tillgänglighet och bilder (granskning 2026-11-30) ---------- */
+
+/* Brödtexten följer webbläsarens textstorlek, som rubrikerna redan gör. */
+body { font-size: 1rem; }
+.visually-hidden { clip-path: inset(50%); margin: -1px; padding: 0; border: 0; }
+
+/* Tryckytor: 44 px höga utan att layouten flyttar sig. */
+.nav a, .index a { display: inline-block; padding-block: 13px; margin-block: -13px; }
+.foot-links a { display: inline-block; padding-block: 11px; margin-block: -11px; }
+.foot-links { row-gap: 22px; } /* rader som bryts får inte överlappande tryckytor */
+
+/* Texten på fotona: mörkare upptill så att raden klarar 3:1 även mot ljus himmel,
+   och en skugga nedtill för fotografens namn. */
+.stage-photo::after {
+  background: linear-gradient(180deg,
+    rgba(6, 17, 29, .66) 0%, rgba(6, 17, 29, .4) 30%, rgba(6, 17, 29, 0) 62%,
+    rgba(6, 17, 29, 0) 78%, rgba(6, 17, 29, .5) 100%);
+}
+.stage-photo figcaption { font-size: .8125rem; opacity: 1; text-shadow: 0 1px 3px rgba(6, 17, 29, .7); }
+.stage-photo picture { position: absolute; inset: 0; z-index: -1; }
+
+/* Ingen text under 13 px. */
+.map-figure figcaption { font-size: .8125rem; }
+
+/* Nästa tåg på mobil: ytan är lika hög som telefonen, så att den inte klipps. */
+@media (max-width: 780px) { .stage-single { aspect-ratio: 4 / 5; } }
