@@ -499,7 +499,7 @@ main > section:last-child { padding-bottom: 0; }
   --display: "Inter Display", var(--font);
   --shadow: 0 8px 20px rgba(0, 0, 0, .08);
 }
-h1, h2, h3, .statement, .photo-line, .dark-line, .big-link, .ways b, .features b, .stamp { font-family: var(--display); font-stretch: 100%; }
+h1, h2, h3, .statement, .photo-line, .dark-line, .big-link, .ways b, .features b { font-family: var(--display); font-stretch: 100%; }
 h1, h2, h3, .statement, .photo-line, .dark-line { font-weight: 600; letter-spacing: -0.03em; }
 .label { font-family: var(--font); font-weight: 400; letter-spacing: 0; }
 h2.label { font-size: .9rem; line-height: 1.6; }
@@ -529,19 +529,10 @@ a:focus-visible { outline-color: var(--fg); border-radius: 0; }
 .stage-dark .label { color: #a6a6a6; }
 .dark-text p:last-child { color: #c9c9c9; }
 
-/* Stämpeln: MEDGES EJ i versaler, Inter Display Bold, i en tunn rektangulär ram. Ren och platt. */
-.stamp { display: inline-block; vertical-align: .2em; padding: .32em .55em .26em; border: 1.5px solid currentColor; color: var(--red); font-weight: 700; font-size: .8rem; line-height: 1; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
-
-/* Nejen på startsidan: en rad var, stämpeln efter. */
-.nos-section { border-top: 0; padding-top: 0; }
-.nos { list-style: none; margin: 0; padding: 0; display: grid; }
-.nos li { font-family: var(--display); font-weight: 600; font-size: clamp(1.6rem, 3.6vw, 2.8rem); line-height: 1.1; letter-spacing: -0.03em; padding-block: 22px; border-top: 1px solid var(--line); text-wrap: balance; }
-.nos li:first-child { border-top: 0; padding-top: 0; }
-.nos li:last-child { padding-bottom: 0; }
-.nos .stamp { margin-left: .4em; font-size: clamp(.72rem, 1.1vw, .9rem); }
 
 /* Det vi har gjort: rubriken ovanför bilderna. */
-.work > .pair:first-child { padding-top: var(--air); border-top: 1px solid var(--line); }
+.work { border-top: 1px solid var(--line); }
+.work > .pair:first-child { padding-top: var(--air); }
 .work > .pair:first-child .statement { margin: 0; }
 
 /* Så arbetar vi: länken till Om under listan, utan egen linje. */
