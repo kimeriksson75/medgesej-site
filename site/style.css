@@ -479,3 +479,69 @@ main > section:last-child { padding-bottom: 0; }
   .stage-float .f1 { width: 40%; left: 8%; top: 7%; }
   .stage-float .f2 { width: 40%; left: 52%; top: 17%; }
 }
+
+/* ---------- Medges Ej som hållning (BRAND.md, 2026-12-01) ----------
+   Svart, vitt och mycket luft. Rött bara i loggans streck och i stämpeln.
+   Blått hör till Flytta bilen och har tagits bort ur sajten: länkar är svarta och understrukna,
+   mörka ytor är svarta. Inter Display i rubriker och stämplar, systemets typsnitt i brödtext. */
+@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/inter-display-semibold.woff2") format("woff2"); }
+@font-face { font-family: "Inter Display"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/inter-display-bold.woff2") format("woff2"); }
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --fg: #000000;
+  --ink: #000000;
+  --muted: #5e5e5e;
+  --line: #d6d6d6;
+  --stage: #ededed;
+  --accent: #000000;
+  --red: #c8232c;
+  --display: "Inter Display", var(--font);
+  --shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+h1, h2, h3, .statement, .photo-line, .dark-line, .big-link, .ways b, .features b { font-family: var(--display); font-stretch: 100%; }
+h1, h2, h3, .statement, .photo-line, .dark-line { font-weight: 600; letter-spacing: -0.03em; }
+.label { font-family: var(--font); font-weight: 400; letter-spacing: 0; }
+h2.label { font-size: .9rem; line-height: 1.6; }
+
+/* Loggan i sidhuvudet: det strukna ej på svart, från loggpaketet. */
+.mark { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 0; background: none; display: block; }
+@media (max-width: 560px) { .mark { width: 32px; height: 32px; } }
+.brand .sub:empty { display: none; }
+
+/* Länkar: svarta och understrukna. Hover gör strecket tjockare i stället för att byta färg. */
+.links-small a:hover, .big-link a:hover, .story a:hover, .contact-text a:hover, .not-agency a:hover { color: var(--fg); text-decoration-thickness: 2px; }
+.nav a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 6px; }
+.contact-text a, .not-agency a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.button { background: var(--fg); border-color: var(--fg); color: #fff; }
+.button.ghost { background: transparent; color: var(--fg); border-color: var(--fg); }
+.links-row a { color: var(--fg); }
+a:focus-visible { outline-color: var(--fg); border-radius: 0; }
+
+/* Skuggor och mörka toner utan blått. */
+.stage .phone { box-shadow: 0 40px 70px rgba(0, 0, 0, .2), 0 6px 14px rgba(0, 0, 0, .1); }
+.stage-photo::after {
+  background: linear-gradient(180deg,
+    rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .38) 30%, rgba(0, 0, 0, 0) 62%,
+    rgba(0, 0, 0, 0) 72%, rgba(0, 0, 0, .62) 100%);
+}
+.stage-photo figcaption { text-shadow: 0 1px 3px rgba(0, 0, 0, .7); }
+.stage-dark .label { color: #a6a6a6; }
+.dark-text p:last-child { color: #c9c9c9; }
+
+
+/* Det vi har gjort: rubriken ovanför bilderna. */
+.work { border-top: 1px solid var(--line); }
+.work > .pair:first-child { padding-top: var(--air); }
+.work > .pair:first-child .statement { margin: 0; }
+
+/* Så arbetar vi: länken till Om under listan, utan egen linje. */
+.not-agency { border-top: 0; padding-top: 0; }
+.mission p { font-size: 1.2rem; }
+.brand .name:last-child { grid-row: 1 / span 2; }
+.brand .name, .brand .sub { white-space: nowrap; }
+/* Fyra menyval får inte plats bredvid namnet på en telefon: där räcker loggan. */
+@media (max-width: 560px) {
+  .brand .name, .brand .sub { display: none; }
+  .nav { gap: 14px; font-size: .875rem; }
+}

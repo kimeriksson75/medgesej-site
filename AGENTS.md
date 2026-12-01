@@ -1,6 +1,6 @@
 # medgesej.se
 
-Webbplatsen för appstudion Medges Ej. Se README.md för hur sajten byggs och vilka adresser som inte får flyttas.
+Webbplatsen för Medges Ej. Se README.md för hur sajten byggs och vilka adresser som inte får flyttas.
 
 ## Brand & Communication (gäller alltid)
 
