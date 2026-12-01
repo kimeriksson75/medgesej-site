@@ -1,10 +1,10 @@
 # medgesej.se
 
-Webbplatsen för appstudion Medges Ej. Repot äger domänen medgesej.se och bygger hela sajten med GitHub Pages.
+Webbplatsen för Medges Ej. Repot äger domänen medgesej.se och bygger hela sajten med GitHub Pages.
 
 | Sökväg | Kommer från |
 | --- | --- |
-| `/` | `site/index.html`, studiohubben |
+| `/` | `site/index.html`, startsidan |
 | `/support/` | `site/support/index.html` |
 | `/nasta-tag/` | webbappen i [kimeriksson75/nasta-tag](https://github.com/kimeriksson75/nasta-tag), hämtas vid bygget |
 | `/nasta-tag/integritet.html` | `integritet.html` i nasta-tag |
