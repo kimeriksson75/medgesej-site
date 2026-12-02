@@ -567,3 +567,9 @@ h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-
 
 /* Punkterna börjar uppifrån, så att rubrikerna står på samma linje även när texterna är olika långa. */
 .ways li, .features li { align-content: start; }
+
+/* Vårt arbete och en tunnare startsida (2026-12-02) */
+.work-page .hero { padding-block: 96px 72px; }
+.work-page .work { border-top: 0; }
+#hallning, #arbete { border-top: 1px solid var(--line); }
+.home .section-lede + .links-small { margin-top: 24px; }
