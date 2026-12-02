@@ -573,3 +573,8 @@ h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-
 .work-page .work { border-top: 0; }
 #hallning, #arbete { border-top: 1px solid var(--line); }
 .home .section-lede + .links-small { margin-top: 24px; }
+.home-photo { margin: 0 0 8px; }
+.home-photo img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 82%; }
+.home-photo figcaption { margin-top: 10px; font-size: .8125rem; color: var(--muted); }
+@media (max-width: 680px) { .home-photo img { aspect-ratio: 4 / 5; object-position: 50% 60%; } }
+.contact-mail { margin-top: 24px !important; }
