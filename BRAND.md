@@ -78,8 +78,8 @@ Håll isär tre saker:
 
 *Förslag*, rubriker:
 
-- Startsidan: *Det mesta behöver man inte gå med på.*
-- Det vi har gjort: *Ibland räcker det inte att säga nej.*
+- Startsidan: *Det mesta behöver man inte gå med på.* Den enda rubriken i första vyn (Kims beslut 2026-12-02).
+- Vårt arbete (menyval och avsnitt, Kims beslut 2026-12-02): *Ibland räcker det inte att säga nej.*
 - Så arbetar vi: *Vi gillar när saker bara fungerar.* (finns i dag, behålls)
 - Kontakt: *Vad medger du inte?*
 
