@@ -530,7 +530,7 @@ a:focus-visible { outline-color: var(--fg); border-radius: 0; }
 .dark-text p:last-child { color: #c9c9c9; }
 
 
-/* Det vi har gjort: rubriken ovanför bilderna. */
+/* Vårt arbete: rubriken ovanför bilderna. */
 .work { border-top: 1px solid var(--line); }
 .work > .pair:first-child { padding-top: var(--air); }
 .work > .pair:first-child .statement { margin: 0; }
@@ -545,3 +545,25 @@ a:focus-visible { outline-color: var(--fg); border-radius: 0; }
   .brand .name, .brand .sub { display: none; }
   .nav { gap: 14px; font-size: .875rem; }
 }
+
+/* ---------- Startsidan, justeringar 2026-12-02 ---------- */
+
+/* Sidhuvudet: ordmärket "medges ej", där strecket går genom ej. Bara ett ej i sidhuvudet. */
+.brand { display: flex; align-items: center; gap: 14px; }
+.wordmark { display: block; height: 26px; width: auto; fill: currentColor; }
+.brand .sub { color: var(--muted); }
+@media (max-width: 560px) { .wordmark { height: 22px; } .brand .sub { display: none; } }
+
+/* Tyngre rubriker överallt. */
+h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-line, .dark-line, .ways b, .features b { font-weight: 700; }
+.label { font-weight: 400; }
+
+/* Startsidans inledning fyller första vyn: rubriken står ensam, resten kommer när man skrollar. */
+.home .intro { min-height: calc(100svh - 72px); align-content: center; padding-block: 48px 64px; }
+@media (max-width: 780px) { .home .intro { align-content: end; padding-block: 32px 48px; } }
+
+/* Mejladressen som en vanlig länk. */
+.contact-mail { margin-top: 20px !important; }
+
+/* Punkterna börjar uppifrån, så att rubrikerna står på samma linje även när texterna är olika långa. */
+.ways li, .features li { align-content: start; }
