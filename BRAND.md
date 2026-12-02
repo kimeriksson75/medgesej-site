@@ -80,6 +80,7 @@ Håll isär tre saker:
 
 - Startsidan: *Det mesta behöver man inte gå med på.* Den enda rubriken i första vyn (Kims beslut 2026-12-02).
 - Vårt arbete (menyval och avsnitt, Kims beslut 2026-12-02): *Ibland räcker det inte att säga nej.*
+- Produkterna har en egen sida, Vårt arbete på /produkter/ (Kims beslut 2026-12-02). Startsidan visar hållningen och bara en rad om arbetet, med länk dit.
 - Så arbetar vi: *Vi gillar när saker bara fungerar.* (finns i dag, behålls)
 - Kontakt: *Vad medger du inte?*
 
