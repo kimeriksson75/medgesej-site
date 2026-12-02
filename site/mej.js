@@ -24,10 +24,11 @@ function build(a) {
   if (variant === 'd') fin = el('path', { d: M.glyphs['.'], fill: RED }, all);
   else { const m = 6; fin = el('rect', { x: M.ej[0] - m, y: M.strike.y0, width: M.ej[1] - M.ej[0] + 2*m, height: M.strike.h, fill: RED }, all); }
 
-  // Rytmen: bokstäverna accelererar in i glipan och slår ihop, ordet fjädrar till,
-  // och strecket eller punkten kommer som svar på slaget. t i millisekunder.
-  const R = { press: 460, gap: 70, strike: 190, drop: 170, bounce: 200 };
-  const press = bez(.55, 0, .95, .55), shoot = bez(.15, .9, .3, 1);
+  // Rytmen: bokstäverna glider in i glipan och slår ihop, ordet fjädrar till,
+  // och efter en paus kommer strecket eller punkten som svar på slaget.
+  // t i millisekunder vid tempo 1; TEMPO sträcker hela förloppet. Inställt av Kim 2026-12-02.
+  const R = { press: 340, slag: .7, slagMs: 40, gap: 280, strike: 460, drop: 170, bounce: 200 }, TEMPO = 1.15;
+  const press = bez(0, 0, .58, 1), shoot = bez(.15, .9, .3, 1);
   const cx = (M.end[0] + M.dot + 20) / 2;
   if (variant === 'd') { fin.style.transformBox = 'fill-box'; fin.style.transformOrigin = '50% 100%'; }
   function render(t) {
@@ -36,8 +37,8 @@ function build(a) {
     gl.forEach((g, i) => g && g.setAttribute('transform', `translate(${M.start[i] + (LEFT.includes(i) ? dL : dR) * p} 0)`));
     const sx = M.slit0 + (M.slit1 - M.slit0) * p;
     rL.setAttribute('width', 2000 + sx); rR.setAttribute('x', sx);
-    const q = (t - hit) / 150, k = q > 0 && q < 1 ? Math.sin(q * Math.PI) * (1 - q) : 0;
-    all.setAttribute('transform', `translate(${-SHIFT * p} 0) translate(${cx} 0) scale(${1 + .05 * k} ${1 - .07 * k}) translate(${-cx} 0)`);
+    const q = (t - hit) / R.slagMs, k = q > 0 && q < 1 ? Math.sin(q * Math.PI) * (1 - q) : 0;
+    all.setAttribute('transform', `translate(${-SHIFT * p} 0) translate(${cx} 0) scale(${1 + .05 * k * R.slag} ${1 - .07 * k * R.slag}) translate(${-cx} 0)`);
     if (variant === 'd') {
       const f = (t - ans) / R.drop, b = (t - ans - R.drop) / R.bounce;
       let y = -70, sxk = 1, syk = 1;
@@ -56,7 +57,7 @@ function build(a) {
   const animate = a.dataset.play !== undefined && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!animate) { render(TOTAL); return; }
   render(0);
-  const go = () => { const t0 = performance.now(); const loop = now => { const t = Math.min(TOTAL, now - t0); render(t); if (t < TOTAL) requestAnimationFrame(loop); }; requestAnimationFrame(loop); };
+  const go = () => { const t0 = performance.now(); const loop = now => { const t = Math.min(TOTAL, (now - t0) / TEMPO); render(t); if (t < TOTAL) requestAnimationFrame(loop); }; requestAnimationFrame(loop); };
   setTimeout(go, 500);
 }
 document.querySelectorAll('a.brand[data-mej]').forEach(build);
