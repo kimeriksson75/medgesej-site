@@ -582,3 +582,95 @@ h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-
 
 /* mej: ordmärket ritat av /mej.js. Samma höjd som det gamla ordmärket, bokstäverna följer textfärgen. */
 .wordmark.mej { height: 26px; overflow: visible; }
+
+/* ---------- Startsidan B (2026-12-08) ----------
+   Formen lånad från Nothing och Teenage Engineering, inte deras utseende: ljusgrå botten,
+   numrerade avsnitt med små etiketter i maskinskrift, en ojämn uppställning, grå rutor för nejen
+   och en svart sidfot. Rubrikerna är kvar i fet Inter Display. Gäller bara startsidan (body.start). */
+.start {
+  --bg: #f2f2f0;
+  --muted: #5a5a58;
+  --line: #d4d4d0;
+  --tile: #e6e6e3;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  padding-inline: 0;
+  padding-bottom: 0;
+}
+.start .wrap { padding-inline: 20px; }
+
+/* Sidhuvudet: en vit list mitt på, som stannar kvar när man skrollar. */
+.start .top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; padding-block: 14px; }
+.start .top-bar { display: flex; align-items: center; gap: 40px; padding: 10px 18px; background: #fff; border: 1px solid var(--line); }
+.start .nav { gap: 22px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 560px) { .start .top-bar { gap: 20px; padding: 8px 12px; } .start .nav { gap: 12px; font-size: .6875rem; letter-spacing: .03em; } }
+
+/* Inledningen: rubriken på tre rader längst ner till vänster, ingressen till höger. */
+.start .intro { position: relative; min-height: calc(100svh - 74px); align-content: end; padding-block: 48px 72px; }
+.start .intro::before, .start .intro::after { content: "+"; position: absolute; top: 20px; font-family: var(--mono); font-size: .875rem; line-height: 1; color: var(--muted); }
+.start .intro::before { left: -4px; }
+.start .intro::after { right: -4px; }
+.start .intro h1 { max-width: none; }
+@media (max-width: 780px) { .start .intro { padding-block: 32px 48px; } }
+
+/* Små etiketter och länkar i maskinskrift. */
+.start .tag { margin: 0 0 18px; display: flex; justify-content: space-between; gap: 16px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.start .tag-link { margin: 24px 0 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
+.start .tag-link a { color: var(--fg); text-underline-offset: 4px; }
+.start .tag-link a:hover { text-decoration-thickness: 2px; }
+
+/* Avsnitten: inga linjer, luften delar av. */
+.start section, .start #hallning, .start #arbete { border-top: 0; padding-block: 0 160px; }
+@media (max-width: 780px) { .start section, .start #hallning, .start #arbete { padding-bottom: 96px; } }
+.start .b-text h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.02; margin: 0 0 20px; }
+.start .b-text p:not(.tag):not(.tag-link) { margin: 0 0 14px; }
+.start .b-text { max-width: 440px; }
+.start .b-text-wide { max-width: 720px; }
+.start #kontakt h2 { font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1; }
+.start .contact-text { font-size: 1.05rem; max-width: 56ch; }
+.start .contact-mail { font-size: .9375rem; margin-top: 24px !important; text-transform: none; letter-spacing: .02em; }
+
+/* Bild och text förskjutna mot varandra. */
+.b-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 6%; }
+.b-photo { position: relative; margin: 0; flex: 1 1 520px; max-width: 640px; }
+.b-photo img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 9; object-fit: cover; }
+.b-photo::after { content: "+"; position: absolute; right: 12px; top: 8px; font-family: var(--mono); font-size: .875rem; color: #fff; }
+.b-photo figcaption { display: flex; justify-content: space-between; gap: 16px; margin-top: 10px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.b-text-low { flex: 1 1 320px; padding-top: 240px; }
+@media (max-width: 780px) { .b-text-low { padding-top: 0; } }
+
+/* Nejen: grå rutor som bryter uppställningen. */
+.nej-grid { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 1000px) { .nej-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .nej-grid { grid-template-columns: minmax(0, 1fr); } }
+.nej { background: var(--tile); padding: 24px; min-height: 300px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
+@media (max-width: 560px) { .nej { min-height: 200px; } }
+.nej-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.nej-nr { font-family: var(--display); font-weight: 700; font-size: 2.75rem; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.nej-svar { font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border: 1px solid var(--fg); color: var(--fg); text-decoration: none; }
+.nej-svar:hover { background: var(--fg); color: var(--bg); }
+.nej h3 { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; }
+
+/* Vårt arbete: nejet och svaret, med fotot bredvid. */
+.b-row-end { align-items: flex-end; }
+.b-row-end .b-text { flex: 1 1 320px; padding-bottom: 40px; }
+.svar { flex: 1 1 560px; max-width: 760px; display: flex; flex-wrap: wrap; gap: 12px; }
+.svar-cards { flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px; }
+.svar-card { background: #fff; border: 1px solid var(--line); padding: 24px; color: var(--fg); text-decoration: none; }
+.svar-card .tag { margin-bottom: 12px; font-size: .6875rem; }
+.svar-line { margin: 0; font-family: var(--display); font-size: 1.375rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
+.svar-dark { background: #000; border-color: #000; color: #f2f2f0; }
+.svar-dark .tag { color: #a8a8a4; }
+a.svar-dark:hover .svar-line { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.svar-photo { flex: 1 1 260px; display: block; min-width: 0; }
+.svar-photo img { display: block; width: 100%; height: 100%; min-height: 320px; object-fit: cover; }
+
+/* Sidfoten: svart, med menyn stort i mitten och ett svagt prickrutnät. */
+.b-foot { margin-top: 0; padding: 140px 20px 28px; border-top: 0; display: block; background-color: #000; background-image: radial-gradient(#262626 1px, transparent 1.2px); background-size: 24px 24px; color: #f2f2f0; }
+.b-foot-nav { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.b-foot-nav a { display: inline-block; padding-block: 4px; font-family: var(--display); font-weight: 700; font-size: clamp(2.25rem, 4.4vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; color: #f2f2f0; text-decoration: none; }
+.b-foot-nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.b-foot-legal { max-width: 1320px; margin: 140px auto 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: #a8a8a4; }
+.b-foot-legal a { color: #a8a8a4; display: inline-block; padding-block: 13px; margin-block: -13px; }
+.b-foot a:focus-visible { outline-color: #f2f2f0; }
+/* Ankarlänkar (Hör av dig, #kontakt) landar under den fasta listen, inte bakom den. */
+.start section { scroll-margin-top: 84px; }
