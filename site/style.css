@@ -674,3 +674,21 @@ a.svar-dark:hover .svar-line { text-decoration: underline; text-decoration-thick
 .b-foot a:focus-visible { outline-color: #f2f2f0; }
 /* Ankarlänkar (Hör av dig, #kontakt) landar under den fasta listen, inte bakom den. */
 .start section { scroll-margin-top: 84px; }
+
+/* ---------- Nejet och svaret i färg, och citaten (2026-12-08) ----------
+   Två färger med var sin roll, som på skylten parkering förbjuden: rött är nejet, blått är svaret.
+   Bara som små markörer: ett rött streck (loggans och skyltens) och en blå skiva. Aldrig stora ytor.
+   Det världen säger till oss står inom svenska citattecken, ”så här”. */
+.start { --red: #c8232c; --blue: #003da5; }
+.mark-nej { display: inline-block; width: 14px; height: 3px; margin-right: 8px; vertical-align: 0.3em; background: var(--red); transform: rotate(-35deg); }
+.dot-svar { display: inline-block; width: 9px; height: 9px; margin-right: 8px; vertical-align: 0.05em; border-radius: 50%; background: var(--blue); }
+.svar-dark .dot-svar { background: #4d86ff; }
+
+.start .nej-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .start .nej-grid { grid-template-columns: minmax(0, 1fr); } }
+.nej-quote { margin: 0 0 14px; }
+.nej-quote p { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-indent: -0.38em; }
+.nej-answer { margin: 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
+.svar-tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px; border: 1px solid var(--blue); color: var(--blue); text-decoration: none; }
+.svar-tag:hover { background: var(--blue); color: #fff; }
+.svar-tag:hover .dot-svar { background: #fff; }
