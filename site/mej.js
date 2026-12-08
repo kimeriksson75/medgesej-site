@@ -54,6 +54,28 @@ function build(a) {
   const TOTAL = R.press + R.gap + Math.max(R.strike, R.drop + R.bounce);
   a.querySelector('svg')?.remove();
   a.prepend(svg);
+  // data-scroll: medges ej högst upp på sidan, mej när man skrollar ner, och tillbaka igen.
+  // Ordmärket blir smalare i takt med att bokstäverna går ihop, så att det som omger det följer med.
+  if (a.dataset.scroll !== undefined) {
+    const W0 = M.width, W1 = M.ej[1] + 6 - SHIFT, H = 98;
+    const draw = t => { render(t); const p = press(clamp(t / R.press)); svg.setAttribute('viewBox', `0 -76 ${W0 + (W1 - W0) * p} ${H}`); };
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    let t = 0, target = 0, last = null, raf = 0;
+    const step = now => {
+      const dt = last === null ? 16 : (now - last) / TEMPO; last = now;
+      t = target > t ? Math.min(target, t + dt) : Math.max(target, t - dt * 1.6);
+      draw(t);
+      if (t !== target) raf = requestAnimationFrame(step); else { raf = 0; last = null; }
+    };
+    const update = () => {
+      target = scrollY > 40 ? TOTAL : 0;
+      if (still.matches) { t = target; draw(t); return; }
+      if (!raf && t !== target) raf = requestAnimationFrame(step);
+    };
+    draw(0); update();
+    addEventListener('scroll', update, { passive: true });
+    return;
+  }
   const animate = a.dataset.play !== undefined && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!animate) { render(TOTAL); return; }
   render(0);
