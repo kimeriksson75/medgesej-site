@@ -756,6 +756,6 @@ a.svar-dark:hover .svar-line { text-decoration: underline; text-decoration-thick
 @media (max-width: 680px) { .b .faq { grid-template-columns: minmax(0, 1fr); } .b .faq li { min-height: 0; } .b .hero-doc { padding-block: 64px 56px; } .b .doc-page > section { padding-block: 0 72px; } }
 
 /* Apples App Store-märke: minst 40 px högt, fri yta en fjärdedel av höjden (Apples riktlinjer). */
-.app-badge { margin: 24px 0 0 !important; line-height: 0; }
+.app-badge { margin: 24px 0 0 !important; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; font-size: .95rem !important; }
 .app-badge a { display: inline-block; }
 .app-badge img { display: block; height: 40px; width: auto; }
