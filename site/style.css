@@ -505,9 +505,6 @@ h1, h2, h3, .statement, .photo-line, .dark-line { font-weight: 600; letter-spaci
 .label { font-family: var(--font); font-weight: 400; letter-spacing: 0; }
 h2.label { font-size: .9rem; line-height: 1.6; }
 
-/* Loggan i sidhuvudet: det strukna ej på svart, från loggpaketet. */
-.mark { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 0; background: none; display: block; }
-@media (max-width: 560px) { .mark { width: 32px; height: 32px; } }
 .brand .sub:empty { display: none; }
 
 /* Länkar: svarta och understrukna. Hover gör strecket tjockare i stället för att byta färg. */
@@ -580,14 +577,11 @@ h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-
 @media (max-width: 680px) { .home-photo img { aspect-ratio: 4 / 5; object-position: 50% 60%; } }
 .contact-mail { margin-top: 24px !important; }
 
-/* mej: ordmärket ritat av /mej.js. Samma höjd som det gamla ordmärket, bokstäverna följer textfärgen. */
-.wordmark.mej { height: 26px; overflow: visible; }
-
 /* ---------- Startsidan B (2026-12-08) ----------
    Formen lånad från Nothing och Teenage Engineering, inte deras utseende: ljusgrå botten,
    numrerade avsnitt med små etiketter i maskinskrift, en ojämn uppställning, grå rutor för nejen
-   och en svart sidfot. Rubrikerna är kvar i fet Inter Display. Gäller bara startsidan (body.start). */
-.start {
+   och en svart sidfot. Rubrikerna är kvar i fet Inter Display. Gäller alla sidor med body.b sedan 2026-12-09; det som bara rör startsidan ligger under .b. */
+.b {
   --bg: #f2f2f0;
   --muted: #5a5a58;
   --line: #d4d4d0;
@@ -596,38 +590,38 @@ h1, h2, h3, .hero h1, .product h3, .statement, .photo-line, .stage-photo .photo-
   padding-inline: 0;
   padding-bottom: 0;
 }
-.start .wrap { padding-inline: 20px; }
+.b .wrap { padding-inline: 20px; }
 
 /* Sidhuvudet: en vit list mitt på, som stannar kvar när man skrollar. */
-.start .top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; padding-block: 14px; }
-.start .top-bar { display: flex; align-items: center; gap: 40px; padding: 10px 18px; background: #fff; border: 1px solid var(--line); }
-.start .nav { gap: 22px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
-@media (max-width: 560px) { .start .top-bar { gap: 20px; padding: 8px 12px; } .start .nav { gap: 12px; font-size: .6875rem; letter-spacing: .03em; } }
+.b .top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; padding-block: 14px; }
+.b .top-bar { display: flex; align-items: center; gap: 40px; padding: 10px 18px; background: #fff; border: 1px solid var(--line); }
+.b .nav { gap: 22px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 560px) { .b .top-bar { gap: 20px; padding: 8px 12px; } .b .nav { gap: 12px; font-size: .6875rem; letter-spacing: .03em; } }
 
 /* Inledningen: rubriken på tre rader längst ner till vänster, ingressen till höger. */
-.start .intro { position: relative; min-height: calc(100svh - 74px); align-content: end; padding-block: 48px 72px; }
-.start .intro::before, .start .intro::after { content: "+"; position: absolute; top: 20px; font-family: var(--mono); font-size: .875rem; line-height: 1; color: var(--muted); }
-.start .intro::before { left: -4px; }
-.start .intro::after { right: -4px; }
-.start .intro h1 { max-width: none; }
-@media (max-width: 780px) { .start .intro { padding-block: 32px 48px; } }
+.b .intro { position: relative; min-height: calc(100svh - 74px); align-content: end; padding-block: 48px 72px; }
+.b .intro::before, .b .intro::after { content: "+"; position: absolute; top: 20px; font-family: var(--mono); font-size: .875rem; line-height: 1; color: var(--muted); }
+.b .intro::before { left: -4px; }
+.b .intro::after { right: -4px; }
+.b .intro h1 { max-width: none; }
+@media (max-width: 780px) { .b .intro { padding-block: 32px 48px; } }
 
 /* Små etiketter och länkar i maskinskrift. */
-.start .tag { margin: 0 0 18px; display: flex; justify-content: space-between; gap: 16px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.start .tag-link { margin: 24px 0 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
-.start .tag-link a { color: var(--fg); text-underline-offset: 4px; }
-.start .tag-link a:hover { text-decoration-thickness: 2px; }
+.b .tag { margin: 0 0 18px; display: flex; justify-content: space-between; gap: 16px; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.b .tag-link { margin: 24px 0 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
+.b .tag-link a { color: var(--fg); text-underline-offset: 4px; }
+.b .tag-link a:hover { text-decoration-thickness: 2px; }
 
 /* Avsnitten: inga linjer, luften delar av. */
-.start section, .start #hallning, .start #arbete { border-top: 0; padding-block: 0 160px; }
-@media (max-width: 780px) { .start section, .start #hallning, .start #arbete { padding-bottom: 96px; } }
-.start .b-text h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.02; margin: 0 0 20px; }
-.start .b-text p:not(.tag):not(.tag-link) { margin: 0 0 14px; }
-.start .b-text { max-width: 440px; }
-.start .b-text-wide { max-width: 720px; }
-.start #kontakt h2 { font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1; }
-.start .contact-text { font-size: 1.05rem; max-width: 56ch; }
-.start .contact-mail { font-size: .9375rem; margin-top: 24px !important; text-transform: none; letter-spacing: .02em; }
+.b section, .b #hallning, .b #arbete { border-top: 0; padding-block: 0 160px; }
+@media (max-width: 780px) { .b section, .b #hallning, .b #arbete { padding-bottom: 96px; } }
+.b .b-text h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.02; margin: 0 0 20px; }
+.b .b-text p:not(.tag):not(.tag-link) { margin: 0 0 14px; }
+.b .b-text { max-width: 440px; }
+.b .b-text-wide { max-width: 720px; }
+.b #kontakt h2 { font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1; }
+.b .contact-text { font-size: 1.05rem; max-width: 56ch; }
+.b .contact-mail { font-size: .9375rem; margin-top: 24px !important; text-transform: none; letter-spacing: .02em; }
 
 /* Bild och text förskjutna mot varandra. */
 .b-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 6%; }
@@ -673,22 +667,90 @@ a.svar-dark:hover .svar-line { text-decoration: underline; text-decoration-thick
 .b-foot-legal a { color: #a8a8a4; display: inline-block; padding-block: 13px; margin-block: -13px; }
 .b-foot a:focus-visible { outline-color: #f2f2f0; }
 /* Ankarlänkar (Hör av dig, #kontakt) landar under den fasta listen, inte bakom den. */
-.start section { scroll-margin-top: 84px; }
+.b section { scroll-margin-top: 84px; }
 
 /* ---------- Nejet och svaret i färg, och citaten (2026-12-08) ----------
    Två färger med var sin roll, som på skylten parkering förbjuden: rött är nejet, blått är svaret.
    Bara som små markörer: ett rött streck (loggans och skyltens) och en blå skiva. Aldrig stora ytor.
    Det världen säger till oss står inom svenska citattecken, ”så här”. */
-.start { --red: #c8232c; --blue: #003da5; }
+.b { --red: #c8232c; --blue: #003da5; }
 .mark-nej { display: inline-block; width: 14px; height: 3px; margin-right: 8px; vertical-align: 0.3em; background: var(--red); transform: rotate(-35deg); }
 .dot-svar { display: inline-block; width: 9px; height: 9px; margin-right: 8px; vertical-align: 0.05em; border-radius: 50%; background: var(--blue); }
 .svar-dark .dot-svar { background: #4d86ff; }
 
-.start .nej-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 1000px) { .start .nej-grid { grid-template-columns: minmax(0, 1fr); } }
+.b .nej-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .b .nej-grid { grid-template-columns: minmax(0, 1fr); } }
 .nej-quote { margin: 0; }
 .nej-quote p { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-indent: -0.38em; }
 .nej-answer { margin: 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
 .svar-tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px; border: 1px solid var(--blue); color: var(--blue); text-decoration: none; }
 .svar-tag:hover { background: var(--blue); color: #fff; }
 .svar-tag:hover .dot-svar { background: #fff; }
+
+/* Ordmärket: Fraunces 700 med röd punkt, utan animation (beslut 2026-12-09). */
+.brand-logo img { display: block; height: 30px; width: auto; }
+.brand-logo .wm-short, .scrolled .brand-logo .wm-full { display: none; }
+.scrolled .brand-logo .wm-short { display: block; }
+@media (max-width: 560px) { .brand-logo img { height: 26px; } }
+
+/* ---------- Undersidorna i B (2026-12-09) ----------
+   Samma form som startsidan: inledning som fyller skärmen, etiketter i maskinskrift, numrerade
+   avsnitt, grå rutor i stället för linjer, svart sidfot. Texterna är oförändrade. */
+.b main { counter-reset: sek; }
+.b .hero { position: relative; max-width: none; min-height: calc(100svh - 74px); display: grid; align-content: end; padding-block: 48px 72px; }
+.b .hero::before, .b .hero::after { content: "+"; position: absolute; top: 20px; font-family: var(--mono); font-size: .875rem; line-height: 1; color: var(--muted); }
+.b .hero::before { left: -4px; }
+.b .hero::after { right: -4px; }
+.b .hero h1 { max-width: 14ch; }
+.b .hero .lede { margin-bottom: 0; color: var(--fg); max-width: 46ch; }
+@media (max-width: 780px) { .b .hero { min-height: 0; padding-block: 64px 72px; } }
+.b .eyebrow, .b .label { font-family: var(--mono); font-size: .75rem; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.b .eyebrow a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Avsnitten numreras: 01, 02 … framför etiketten, eller som egen etikett. */
+.b main > section { counter-increment: sek; }
+.b main > section .pair .label::before, .b main > section > .eyebrow::before { content: counter(sek, decimal-leading-zero) "\00a0\00a0"; color: var(--fg); }
+.b main > section:not(:has(.label, > .eyebrow)) > h2::before { content: counter(sek, decimal-leading-zero); display: block; margin: 0 0 18px; font-weight: 400; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; color: var(--fg); }
+.b main > section > h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.02; margin: 0 0 24px; }
+.b .statement { font-weight: 700; }
+.b .pair { padding-block: 0 48px; }
+
+/* Grå rutor i stället för linjer. */
+.b .features, .b .ways { gap: 12px; }
+.b .features li, .b .ways li { background: var(--tile); border-top: 0; padding: 24px; min-height: 180px; align-content: space-between; gap: 24px; }
+.b .ways li::before { font-family: var(--mono); font-weight: 400; font-size: .75rem; color: var(--fg); }
+.b .features b, .b .ways b { font-family: var(--display); font-weight: 600; font-stretch: 100%; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.015em; }
+.b .features span, .b .ways span { color: var(--fg); }
+@media (max-width: 680px) { .b .features, .b .ways { grid-template-columns: minmax(0, 1fr); } .b .features li, .b .ways li { min-height: 0; } }
+.b .index { font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; border-top: 0; }
+.b .index dd { text-transform: none; font-family: inherit; letter-spacing: .02em; }
+.b .stage { --stage: var(--tile); }
+.b .stage-dark { background: #000; }
+.b .stage-photo figcaption, .b .about-photo figcaption, .b .map-figure figcaption, .b .shot figcaption { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.b .shot figcaption { text-transform: none; letter-spacing: .02em; }
+.b .about-photo figcaption { color: var(--muted); }
+.b .story a, .b .contact-text a { color: var(--fg); }
+.b .links-row a, .b .links-small a, .b .not-agency a { font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--fg); text-underline-offset: 4px; }
+.b .button.ghost { border-radius: 0; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.b .pill { border-radius: 0; font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; }
+.b main > section:last-child { padding-bottom: 160px; }
+.b .index + section, .b .stage + section, .b .gallery + section { padding-top: 120px; }
+@media (max-width: 780px) { .b .index + section, .b .stage + section, .b .gallery + section { padding-top: 72px; } }
+.b .hero .pill { justify-self: start; margin-top: 24px; }
+
+/* ---------- Textsidorna i B: support och integritet (2026-12-09) ----------
+   Kort inledning i stället för helskärm, numrerade avsnitt, en smal textspalt, frågor som grå rutor. */
+.b .hero-doc { min-height: 0; padding-block: 120px 72px; }
+.b .hero-doc .doc-meta { margin: 24px 0 0; font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; color: var(--muted); max-width: 60ch; }
+.b .doc-page > section { padding-block: 0 96px; }
+.b .doc-page > section.doc-intro { counter-increment: none; }
+.b .doc-page > section > h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+.b .doc-lede { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.4; margin: 0 0 24px; max-width: 34ch; }
+.b .doc-text { max-width: 62ch; }
+.b .doc-text p, .b .doc-text li { margin: 0 0 16px; }
+.b .doc-text ul { padding-left: 1.1em; margin: 0 0 16px; }
+.b .doc-page a { color: var(--fg); text-underline-offset: 3px; }
+.b .faq { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.b .faq li { background: var(--tile); padding: 24px; min-height: 180px; display: grid; align-content: space-between; gap: 24px; }
+.b .faq b { font-family: var(--display); font-weight: 600; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.015em; }
+@media (max-width: 680px) { .b .faq { grid-template-columns: minmax(0, 1fr); } .b .faq li { min-height: 0; } .b .hero-doc { padding-block: 64px 56px; } .b .doc-page > section { padding-block: 0 72px; } }

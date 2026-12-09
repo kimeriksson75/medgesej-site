@@ -4,7 +4,7 @@ Den här filen bestämmer hur Medges Ej ser ut och låter: på sajten, i produkt
 
 > **Status 2026-12-01.** Ny positionering, sammanförd från varumärkesplattformen ("Medges Ej – förslag till varumärkesplattform") och det tidigare utkastet.
 >
-> - **Beslutat av Kim:** modellen med nejet och svaret, loggan, färgerna, Inter Display i rubriker, att Kim skriver nejen och att bara Kims röst publiceras.
+> - **Beslutat av Kim:** modellen med nejet och svaret, loggan (ändrad 2026-12-09), färgerna, Inter Display i rubriker, att Kim skriver nejen och att bara Kims röst publiceras.
 > - **Förslag, inte godkänt än:** allt som är märkt *Förslag* nedan.
 > - **Öppet:** slogan och reservationen för Grannarna (se Integritet).
 
@@ -202,7 +202,7 @@ Så låter vi inte
 
 ## Visuell identitet
 
-- **Logga (beslut 2026-12-01):** det strukna ej. Vitt "ej" på svart botten. Strecket är e:ets eget tvärstreck, förlängt genom hela ordet, med samma läge och tjocklek. Alternativ med rött streck. Ordmärket "medges ej" har strecket genom "ej". Bokstäverna är Inter Display, ritade som former. Loggpaket och regler: `~/grok/logotyper/medgesej-kit/`. Ersätter tilläggstavlan.
+- **Logga (beslut 2026-12-09, ersätter det strukna ej från 2026-12-01):** ordmärket "medges ej." i Fraunces 700 med röd punkt (#c8232c), kort form "mej.". Inget streck. På sajten står "medges ej." högst upp och "mej." när man har skrollat, utan animation. Bokstäverna är ritade som former ur Fraunces (fritt typsnitt, SIL Open Font License), med avståndet -0,02 em. Filerna: `site/img/logo/`. Verktyget som tog fram dem: `~/grok/logotyper/koncept/logotypverktyg.html`. Favicon och appikon visar "mej." på svart, delningsbilden "medges ej." på svart (tools/icon.html, tools/og.html). Loggpaketet i `~/grok/logotyper/medgesej-kit/` visar fortfarande det strukna ej och ska göras om.
 - **Stämpeln:** MEDGES EJ som återkommande form. *Förslag:* en typografisk etikett i Inter Display Bold, versaler, i en tunn rektangulär ram, ren och platt, utan gummistämpelstruktur. Formen är inte ritad än.
 - **Färger (beslut 2026-12-01, ändrat 2026-12-08):** svart `#000000`, vitt `#ffffff`, rött `#c8232c` och blått `#003da5`. Två färger med var sin roll, som på skylten parkering förbjuden: **rött är nejet**, **blått är svaret**. De används bara som små markörer (det röda strecket, en blå skiva, en tunn ram) och aldrig som stora ytor eller i brödtext. Länkar är svarta och understrukna. Mörka ytor är svarta.
 - **Startsidan (Kims beslut 2026-12-08):** ljusgrå botten `#f2f2f0`, grå rutor `#e6e6e3`, etiketter i systemets maskinskrift och en svart sidfot. Formen är lånad från Nothing och Teenage Engineering, inte deras utseende: ingen punktmatris och inga av deras typsnitt.
