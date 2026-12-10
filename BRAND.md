@@ -151,7 +151,7 @@ Produkterna är svar, inte identitet. Presentera dem med nejet först, sedan vad
 ### Språkregler
 
 - Veckodagar och månader med gemener: tisdag 3 december.
-- **Citattecken:** det världen säger till oss (en skylt, en regel, ett pris) står inom svenska citattecken, ”så här”, med samma tecken i båda ändar. Sedan svarar vi. Vi citerar aldrig recensioner eller press vi inte har (Kims beslut 2026-12-08).
+- **Citattecken:** det världen säger till oss (en skylt, en regel, ett pris) står inom svenska citattecken, ”så här”, med samma tecken i båda ändar. Sedan svarar vi. Vi citerar aldrig recensioner eller press vi inte har (Kims beslut 2026-12-08). Undantag: rubrikerna i nejen-korten på startsidan står utan citattecken (Kims beslut 2026-12-10).
 - Klockslag med punkt: 08.14, 21.09. Tidsintervall med tankstreck: 00–06.
 - Siffror som siffror: 4 minuter, 14 dagar.
 - Inga utropstecken, inga emojis.

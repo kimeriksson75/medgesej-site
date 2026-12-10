@@ -680,8 +680,8 @@ a.svar-dark:hover .svar-line { text-decoration: underline; text-decoration-thick
 
 .b .nej-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1000px) { .b .nej-grid { grid-template-columns: minmax(0, 1fr); } }
-.nej-quote { margin: 0; }
-.nej-quote p { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-indent: -0.38em; }
+.b .nej .nej-title { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
+.nej-reply { margin: 16px 0 0; max-width: 32ch; font-size: 1rem; line-height: 1.45; color: var(--muted); }
 .nej-answer { margin: 0; font-family: var(--mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; }
 .svar-tag { display: inline-flex; align-items: center; font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px; border: 1px solid var(--blue); color: var(--blue); text-decoration: none; }
 .svar-tag:hover { background: var(--blue); color: #fff; }
