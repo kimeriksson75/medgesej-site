@@ -112,7 +112,7 @@ Produkterna är svar, inte identitet. Presentera dem med nejet först, sedan vad
 
 | Produkt | Nejet | Svaret | Status |
 | --- | --- | --- | --- |
-| **Flytta bilen** | Vi glömde städnatten och fick en parkeringsbot. | Vet när gatan städas och påminner kvällen innan och en timme före. Rubrik: "För att parkeringsböter är ett rätt tråkigt sätt att börja dagen." | I TestFlight. Stockholm, Göteborg och Malmö, fler städer på väg. Pris (49 kr/år, 14 dagar gratis) är inte bekräftat, nämn det inte publikt än. |
+| **Flytta bilen** | Vi glömde städnatten och fick en parkeringsbot. | Vet när gatan städas och påminner kvällen innan och en timme före. Rubrik: "För att parkeringsböter är ett rätt tråkigt sätt att börja dagen." | På App Store sedan 9 december 2026: https://apps.apple.com/se/app/id6836537716. Stockholm, Göteborg och Malmö, fler städer på väg. Pris (49 kr/år, 14 dagar gratis) är inte bekräftat, nämn det inte publikt än. |
 | **Nästa tåg** | Varje morgon på väg till jobbet: sen, med telefonen i handen, osäker på om man behöver skynda sig. | Räknar med gångtiden till hållplatsen och säger när du ska gå. Rubrik: "Du behöver inte passa tåget. Tåget kan passa dig." | Webbapp live, snart på App Store. SL i Stockholms län. Nästa bygge har widget, steg på låsskärmen, snooze och regnvarning. |
 
 - Appen heter Flytta bilen, inte "parkeringsappen".
